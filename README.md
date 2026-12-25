@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌌 Nova — Cosmic AI Chatbot
 
-## Getting Started
+Nova is a cosmic AI chatbot built by **Tanushka Kamle** using **Next.js, TypeScript, Tailwind CSS, and Google Gemini**.
 
-First, run the development server:
+She is designed as a warm, personal AI companion with specialised modes for movies, beauty, and coding — wrapped in a deep-space interface inspired by my portfolio.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Live Demo
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Try Nova here:** https://nova-ai-one-pi.vercel.app
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Streaming AI replies** powered by Google Gemini
+- **Four persona modes**
+  - ✨ **Nova** — warm, witty everyday companion
+  - 🎬 **Movie** — spoiler-free movie recommendations
+  - 💄 **Beauty** — practical makeup and skincare guidance
+  - 💻 **Code** — patient, beginner-friendly programming help
+- **Multiple saved chats** with a chat-history sidebar
+- **Markdown rendering** for structured, readable answers
+- **Image upload** so Nova can analyse and discuss photos
+- **Voice input** using the browser Web Speech API
+- **Text-to-speech** to listen to Nova’s replies
+- **Model picker** for Gemini Flash Lite, Flash, and Pro
+- **Creativity slider** controlling response temperature
+- **Copy, regenerate, and stop-generating controls**
+- **Export chat** as a text file
+- **Approximate token counter**
+- **Responsive cosmic UI** with a mobile chat drawer
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **AI:** Google Gemini API through `@google/genai`
+- **Markdown:** React Markdown
+- **Storage:** Browser `localStorage` for saved chats
+- **Deployment:** Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔐 How It Works
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The browser sends chat messages to a server-side Next.js API route. That route reads the Gemini API key from an environment variable, applies the selected persona instructions, and streams Gemini’s response back to the interface.
 
-## Deploy on Vercel
+The API key is never exposed in the browser or committed to GitHub.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Saved chats currently live in the visitor’s browser through `localStorage`, so they remain available on the same device without needing an account.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📸 Screenshots
+
+![Nova screenshot 1](screenshots/nova1.png)
+
+![Nova screenshot 2](screenshots/nova2.png)
+
+![Nova screenshot 3](screenshots/nova3.png)
+
+![Nova screenshot 4](screenshots/nova4.png)
+
+![Nova screenshot 5](screenshots/nova5.png)
+
+## 💻 Run Locally
+
+Clone the repository and install dependencies:
